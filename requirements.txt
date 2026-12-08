@@ -1,7 +1,5 @@
-import io
-from pathlib import Path
-import pandas as pd
-import streamlit as st
-import re
-import os
-from pathlib import Path
+pandas
+streamlit
+io
+re
+os
